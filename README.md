@@ -51,8 +51,8 @@ Hey! I'm **C H Praveen Kumar**, a second-year **B.Tech student in Artificial Int
 ## GitHub Dashboard
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PRAVEENKING09&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=C084FC&icon_color=F15BB5&text_color=E6EDF3" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PRAVEENKING09&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=C084FC&text_color=E6EDF3" alt="Most used languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=PRAVEENKING09&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=C084FC&icon_color=F15BB5&text_color=E6EDF3" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=PRAVEENKING09&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=C084FC&text_color=E6EDF3" alt="Most used languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=PRAVEENKING09&theme=tokyonight&hide_border=true&background=0D1117&ring=C084FC&fire=F15BB5&currStreakLabel=C084FC" alt="GitHub contribution streak" />
 </div>
