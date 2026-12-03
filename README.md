@@ -1,7 +1,7 @@
 <!-- Profile README for PRAVEENKING09 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:9B5DE5,100:F15BB5&height=190&section=header&text=Praveen%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Praveen Kumar profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:9B5DE5,100:F15BB5&height=190&section=header&text=C%20H%20Praveen%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="C H Praveen Kumar profile banner" />
 
   <h3>AI/ML Student · Full-Stack Developer · Tech Explorer</h3>
 
@@ -17,7 +17,7 @@
 
 ## About Me
 
-Hey! I'm **Praveen Kumar**, a second-year **B.Tech student in Artificial Intelligence and Machine Learning** at **Kishkinda University**, focused on learning, building, and improving through practical projects.
+Hey! I'm **C H Praveen Kumar**, a second-year **B.Tech student in Artificial Intelligence and Machine Learning** at **Kishkinda University**, focused on learning, building, and improving through practical projects.
 
 - 🎓 Pursuing B.Tech in Artificial Intelligence and Machine Learning (Expected 2029)
 - 📘 Diploma in Computer Science and Engineering from Sanjay Gandhi Polytechnic — **9.2 CGPA**
